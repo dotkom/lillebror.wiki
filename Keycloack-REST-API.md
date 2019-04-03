@@ -78,3 +78,7 @@
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
+| Authorization | Authorization header. | Required | header |
+| Content-Type | `application/x-www-form-urlencoded` | Required | header |
+| token | token to be introspected | Required | body |
+| token_type | Specify type of token. May be ignored by server | Optional | body |
