@@ -46,17 +46,19 @@
 | client_id | Id of the client | Required | query |
 | scope | Space separated list of requested scopes. Must include `openid` | Required | query |
 | redirect_uri | uri to which the response will be sent. Must be registered for the client | Required | query |
+| state | Opaque value used to maintain state between request and callback | Optional | query | 
+
 
 
 
 ### Authorizing a user
-`auth/realms/{realm-name}/protocol/openid-connect/token`
+`POST auth/realms/{realm-name}/protocol/openid-connect/token`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
-| Authorization | Type and authorization code | Required | header |
+| Authorization | Type and authorization code, `authorization_code` | Required | header |
 | Content-Type | must be application/x-www-form-urlencoded | Required | header |
 | grant-type | Type of grant | Required | body |
 | code | Code retrived from auth endpoints | Required | body | 
