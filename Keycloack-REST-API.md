@@ -35,16 +35,22 @@
 | id | Id of the you want to query in.| Optional | query |
  
 ## Auth
-### Getting a temporary auth code
-`auth/realms/{realm-name}/protocol/openid-connect/token`
+### Authenticating user
+`GET auth/realms/{realm-name}/protocol/openid-connect/token`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
+| response-type |  `code` for OAuth flow, `id_token` for implicit flow | Required | query |
+| client_id | Id of the client | Required | query |
+| scope | Space separated list of requested scopes. Must include `openid` | Required | query |
+| redirect_uri | uri to which the response will be sent. Must be registered for the client | Required | query |
 
-### Getting an auth token
-`auth/realms/{realm-name}/protocol/openid-connect/auth`
+
+
+### Authorizing a user
+`auth/realms/{realm-name}/protocol/openid-connect/token`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
