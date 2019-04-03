@@ -7,7 +7,7 @@
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
-| id | Id of the you want to query in.| Required | path |
+| id | Id of the group you want to query in.| Required | path |
 | first | Paging offset. Query parameter | Optional | query |
 | max | Max number of results. Defaults to 100 | Optional | query |
 ## User sessions
@@ -19,7 +19,7 @@
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
-| id | Id of the you want to query in.| Required | path |
+| id | Id of the client you want to query in.| Required | path |
 | first | Paging offset | Optional | query |
 | max | Max number of results. Defaults to 100 | Optional | query |
 
@@ -32,7 +32,7 @@
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
-| id | Id of the you want to query in.| Optional | query |
+| id | Id of the client you want to fetch| Optional | query |
  
 ## Auth
 ### Authenticating user
