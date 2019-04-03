@@ -50,6 +50,11 @@
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
+| Authorization | Type and authorization code | Required | header |
+| Content-Type | must be application/x-www-form-urlencoded | Required | header |
+| grant-type | Type of grant | Required | body |
+| code | Code retrived from auth endpoints | Required | body | 
+| redirect-uri | Value of redirect_uri from original authentication request | Required | body |
 
 
 ## Getting user claims 
@@ -59,8 +64,4 @@
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
-| Authorization | Type and authorization code | Required | header |
-| Content-Type | must be application/x-www-form-urlencoded | Required | header |
-| grant-type | Type of grant | Required | body |
-| code | Code retrived from auth endpoints | Required | body | 
-| redirect-uri | Value of redirect_uri from original authentication request | Required | body |
+
