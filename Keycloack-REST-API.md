@@ -73,7 +73,7 @@
 | Authorization | Authorization header must send as a Bearer Token | Required | header |
 
 ### Validating token
-'POST auth//realms/{realm-name}/protocol/openid-connect/token/introspect`
+`POST auth//realms/{realm-name}/protocol/openid-connect/token/introspect`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
