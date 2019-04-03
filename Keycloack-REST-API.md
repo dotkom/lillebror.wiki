@@ -4,21 +4,33 @@
 `GET /admin/realms/{realm}/groups/{id}/members?`
 
 #### Parameters
-| Name | Description | Required/Optional |
-| --- | --- | --- |
-| realm | Name of realm you want to query in.| Required |
-| id | Id of the you want to query in.| Required |
-| first | Paging offset | Optional |
-| max | Max number of results. Defaults to 100 | Optional |
+| Name | Description | Required/Optional | Type |
+| --- | --- | --- | --- |
+| realm | Name of realm you want to query in.| Required | path |
+| id | Id of the you want to query in.| Required | path |
+| first | Paging offset. Query parameter | Optional | query |
+| max | Max number of results. Defaults to 100 | Optional | query |
 ## User sessions
 ### Fetching user sessions
 
 `GET /admin/realms/{realm}/clients/{id}/user-sessions`
 
 #### Parameters
-| Name | Description | Required/Optional |
+| Name | Description | Required/Optional | Type |
 | --- | --- | --- |
-| realm | Name of realm you want to query in.| Required |
-| id | Id of the you want to query in.| Required |
-| first | Paging offset | Optional |
-| max | Max number of results. Defaults to 100 | Optional |
+| realm | Name of realm you want to query in.| Required | path |
+| id | Id of the you want to query in.| Required | path |
+| first | Paging offset | Optional | query |
+| max | Max number of results. Defaults to 100 | Optional | query |
+
+## Clients
+### Fetching clients
+
+`GET /admin/realms/{realm}/clients`
+
+#### Parameters
+| Name | Description | Required/Optional | Type |
+| --- | --- | --- |
+| realm | Name of realm you want to query in.| Required | path |
+| id | Id of the you want to query in.| Optional | query |
+ 
