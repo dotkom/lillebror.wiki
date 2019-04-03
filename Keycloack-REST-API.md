@@ -71,3 +71,10 @@
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
 
+### Validating token
+' auth//realms/{realm-name}/protocol/openid-connect/token/introspect`
+
+#### Parameters
+| Name | Description | Required/Optional | Type |
+| --- | --- | --- | --- |
+| realm | Name of realm you want to query in.| Required | path |
