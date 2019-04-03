@@ -17,7 +17,7 @@
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
 | id | Id of the you want to query in.| Required | path |
 | first | Paging offset | Optional | query |
