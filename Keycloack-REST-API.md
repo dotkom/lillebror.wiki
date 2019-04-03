@@ -1,7 +1,7 @@
 ## Users
 ### Fetching users
 
-`GET /admin/realms/{realm}/groups/{id}/members?`
+`GET /admin/realms/{realm}/groups/{id}/members`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
