@@ -35,11 +35,19 @@
 | id | Id of the you want to query in.| Optional | query |
  
 ## Auth
-### Authorization
+### Getting a temporary auth code
+`auth/realms/{realm-name}/protocol/openid-connect/token`
+
+#### Parameters
+| Name | Description | Required/Optional | Type |
+| --- | --- | --- | --- |
+| realm | Name of realm you want to query in.| Required | path |
+
+### Getting a auth token
 `/realms/{realm-name}/protocol/openid-connect/auth`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
-| id | Id of the you want to query in.| Optional | query |
+
