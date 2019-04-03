@@ -64,15 +64,16 @@
 
 
 ## Getting user claims 
-`POST auth/realms/{realm-name}/protocol/openid-connect/userinfo`
+`GET auth/realms/{realm-name}/protocol/openid-connect/userinfo`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
+| Authorization | Authorization header must send as a Bearer Token | Required | header |
 
 ### Validating token
-' auth//realms/{realm-name}/protocol/openid-connect/token/introspect`
+'POST auth//realms/{realm-name}/protocol/openid-connect/token/introspect`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
