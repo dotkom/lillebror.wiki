@@ -43,11 +43,18 @@
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
 
-### Getting a auth token
-`/realms/{realm-name}/protocol/openid-connect/auth`
+### Getting an auth token
+`auth/realms/{realm-name}/protocol/openid-connect/auth`
 
 #### Parameters
 | Name | Description | Required/Optional | Type |
 | --- | --- | --- | --- |
 | realm | Name of realm you want to query in.| Required | path |
 
+## Getting user claims 
+`auth/realms/{realm-name}/protocol/openid-connect/userinfo`
+
+#### Parameters
+| Name | Description | Required/Optional | Type |
+| --- | --- | --- | --- |
+| realm | Name of realm you want to query in.| Required | path |
